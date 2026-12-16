@@ -382,6 +382,13 @@ figure {
   margin: 0;
 }
 
+.full-bleed,
+.full-bleed-chamberlain1,
+.full-bleed-chamberlain2 {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+}
+
 .circleville-img {
   justify-content: center;
   align-items: center;
@@ -592,6 +599,9 @@ main video {
 }
 
 footer {
+  box-sizing: border-box;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
   background-color: #D6F1FF;
   padding: 6rem 0 4rem 0;
   align-items: center;
