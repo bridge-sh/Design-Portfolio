@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Procter & Gamble</title>
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="main.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Freeman&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://use.typekit.net/zeg8lpn.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="icon" type="image/x-icon" href="images/favicon.png">
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <a href="index.html" class="site-logo">
+        <img src="images/logo.svg" alt="Sarah Bridge">
+      </a>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="gallery.html">Extras</a></li>
+          <li><a href="https://drive.google.com/file/d/1mO6600ePEu41eaI_DIYBtDPhi6-fKnrk/view?usp=sharing" target="_blank">Resume&#8599;</a></li>
+        </ul>
+      </nav>
+
+    </header>
+    <main>
+      <figure class="full-bleed-chamberlain1">
+        <img src="images/pg-cover.png" alt="Procter & Gamble">
+      </figure>
+
+
+      <div class="projects-coop">
+        <h2>Procter & Gamble</h2>
+        <div class="objective">
+          <h3>ABOUT</h3>
+          <div class="text-block">
+            <p>Procter & Gamble is a global consumer goods company that produces trusted brands for millions of households.
+            </p>
+            <br>
+            <br>
+
+            <p><b>DIGITAL DESIGN CO-OP | FALL 2026</b></p>
+
+            <p>Worked as part of COHO (Content House), an in-house advertising and production agency for Personal Care brands. Designed engaging organic social graphics and digital promotional assets for Native social media. Developed pre-production storyboards for Olay sponsored brand videos and paid social campaign. Compiled an engaging case study presentation highlighting cross-functional workflows between COHO and brand teams, transforming internal processes into a compelling visual narrative. Created custom team apparel and wall graphics to strengthen COHO’s in-house identity and team culture.</p>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="title">
+        <h3><a href="https://www.instagram.com/native/" target="_blank">Native Social Media&#8599;</a></h3>
+      </div>
+
+      <div class="w4-content w4-display-container" id="carousel1">
+        <img class="mySlides" src="images/emoji1.png" style="width:100%">
+        <img class="mySlides" src="images/emoji2.png" style="width:100%">
+        <img class="mySlides" src="images/emoji3.png" style="width:100%">
+        <img class="mySlides" src="images/emoji4.png" style="width:100%">
+
+        <button class="w4-button w4-black w4-display-left" onclick="plusDivs(-1, 'carousel1')">&#10094;</button>
+        <button class="w4-button w4-black w4-display-right" onclick="plusDivs(1, 'carousel1')">&#10095;</button>
+      </div>
+
+      <div class="w4-content w4-display-container" id="carousel2">
+        <img class="mySlides" src="images/cookie1.png" style="width:100%">
+        <img class="mySlides" src="images/cookie2.png" style="width:100%">
+        <img class="mySlides" src="images/cookie3.png" style="width:100%">
+        <img class="mySlides" src="images/cookie4.png" style="width:100%">
+        <img class="mySlides" src="images/cookie5.png" style="width:100%">
+        <img class="mySlides" src="images/cookie6.png" style="width:100%">
+        <img class="mySlides" src="images/cookie7.png" style="width:100%">
+        <img class="mySlides" src="images/cookie8.png" style="width:100%">
+
+        <button class="w4-button w4-black w4-display-left" onclick="plusDivs(-1, 'carousel2')">&#10094;</button>
+        <button class="w4-button w4-black w4-display-right" onclick="plusDivs(1, 'carousel2')">&#10095;</button>
+      </div>
+
+
+      <script>
+        var slideIndexes = {
+          carousel1: 1,
+          carousel2: 1
+        };
+
+        function plusDivs(n, carouselId) {
+          showDivs(slideIndexes[carouselId] += n, carouselId);
+        }
+
+        function showDivs(n, carouselId) {
+          var i;
+          var carousel = document.getElementById(carouselId);
+          var x = carousel.getElementsByClassName("mySlides");
+
+          if (n > x.length) {
+            slideIndexes[carouselId] = 1;
+          }
+
+          if (n < 1) {
+            slideIndexes[carouselId] = x.length;
+          }
+
+          for (i = 0; i < x.length; i++) {
+            x[i].style.display = "none";
+          }
+
+          x[slideIndexes[carouselId] - 1].style.display = "block";
+        }
+
+        showDivs(1, "carousel1");
+        showDivs(1, "carousel2");
+      </script>
+
+      <div class="santa">
+        <img src="images/santa.png" alt="Native Naughty List">
+      </div>
+
+      <div class="pg-grid">
+        <img src="images/promo1.png" alt="Promo Asset">
+        <img src="images/promo2.png" alt="Promo Asset">
+        <img src="images/promo3.png" alt="Promo Asset">
+      </div>
+
+
+
+
+    </main>
+
+    <footer>
+      <img class="footer-logo" src="images/sb-star.png" alt="SB Star Logo">
+      <ul class="one">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="gallery.html">Extras</a></li>
+        <li><a href="https://drive.google.com/file/d/1mO6600ePEu41eaI_DIYBtDPhi6-fKnrk/view?usp=sharing" target="_blank">Resume</a></li>
+      </ul>
+      <p class="footer-name2">Contact Me</p>
+
+      <ul class="one">
+        <li><a href="mailto:bridgesm2022@gmail.com"> bridgesm2022@gmail.com</a></li>
+      </ul>
+    </footer>
+  </div>
+
+</body>
+</html>
