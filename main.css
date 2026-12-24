@@ -934,7 +934,7 @@ footer ul {
 }
 
 .gallery-title {
-  margin: 4rem 3rem 1.5rem 3rem;
+  margin: 4rem 5rem 1.5rem 5rem;
   text-align: left;
   font-family: "Lato", sans-serif;
 }
@@ -946,8 +946,8 @@ footer ul {
 .gallery {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
-  gap: 1.5rem;
-  padding: 0 3rem 3rem 3rem;
+  gap: 2rem;
+  padding: 0 5rem 3rem 5rem;
   grid-auto-flow: dense;
 }
 
@@ -1009,7 +1009,7 @@ footer ul {
 
 .wide-middle {
   grid-column: 3 / span 4;
-  grid-row: span 2;
+  grid-row: span 1;
 }
 
 /* Bottom */
@@ -1052,6 +1052,16 @@ footer ul {
 .bottom-left {
   grid-column: 1 / span 4;
   grid-row: span 2;
+}
+
+.bottom-left2 {
+  grid-column: 1 / span 2;
+  grid-row: span 1;
+}
+
+.bottom-right2 {
+  grid-column: 3 / span 4;
+  grid-row: span 1;
 }
 
 .pg-grid {
